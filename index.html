@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookware Inventory System</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-dark bg-dark shadow">
+
+        <div class="container">
+
+            <span class="navbar-brand mb-0 h1">
+                 Cookware Inventory System
+            </span>
+
+        </div>
+
+    </nav>
+
+    <div class="container py-4">
+
+        <!-- Dashboard -->
+
+        <div class="row g-3 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h6>Total Products</h6>
+
+                        <h2 id="totalProducts">0</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h6>Total Stock</h6>
+
+                        <h2 id="totalStock">0</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card dashboard-card">
+
+                    <div class="card-body">
+
+                        <h6>Inventory Value</h6>
+
+                        <h2 id="inventoryValue">₱0</h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Form -->
+
+        <div class="card mb-4">
+
+            <div class="card-header">
+
+                <h4 id="formTitle">Add Cookware</h4>
+
+            </div>
+
+            <div class="card-body">
+
+                <form id="inventoryForm">
+
+                    <input type="hidden" id="itemID">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <label class="form-label">Cookware Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                class="form-control"
+                                required>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <label class="form-label">Category</label>
+
+                            <select
+                                id="category"
+                                class="form-select"
+                                required>
+
+                                <option value="">Select</option>
+
+                                <option>Pan</option>
+                                <option>Pot</option>
+                                <option>Knife</option>
+                                <option>Utensil</option>
+                                <option>Bakeware</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <label class="form-label">Material</label>
+
+                            <select
+                                id="material"
+                                class="form-select"
+                                required>
+
+                                <option value="">Select</option>
+
+                                <option>Stainless Steel</option>
+                                <option>Aluminum</option>
+                                <option>Cast Iron</option>
+                                <option>Non-stick</option>
+                                <option>Ceramic</option>
+                                <option>Carbon Steel</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <label class="form-label">Quantity</label>
+
+                            <input
+                                type="number"
+                                id="quantity"
+                                class="form-control"
+                                min="1"
+                                required>
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <label class="form-label">Price (₱)</label>
+
+                            <input
+                                type="number"
+                                id="price"
+                                class="form-control"
+                                min="1"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mt-4">
+
+                        <button
+                            class="btn btn-success"
+                            type="submit"
+                            id="submitBtn">
+
+                            Add Item
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn btn-secondary"
+                            id="cancelEdit"
+                            style="display:none;">
+
+                            Cancel
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Inventory Table -->
+
+        <div class="card">
+
+            <div class="card-header d-flex justify-content-between align-items-center">
+
+                <h4 class="mb-0">
+
+                    Inventory List
+
+                </h4>
+
+                <input
+                    type="text"
+                    id="search"
+                    class="form-control w-25"
+                    placeholder="Search...">
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="table table-striped table-hover align-middle mb-0">
+
+                    <thead class="table-dark">
+
+                        <tr>
+
+                            <th>Item ID</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Material</th>
+                            <th>Quantity</th>
+                            <th>Price</th>
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="inventoryTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

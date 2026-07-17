@@ -1,0 +1,212 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Global
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar{
+    background:linear-gradient(90deg,#1f2937,#111827)!important;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:1.4rem;
+    font-weight:600;
+    letter-spacing:.5px;
+}
+
+/* ==========================
+   Dashboard Cards
+========================== */
+
+.dashboard-card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+.dashboard-card .card-body{
+    padding:25px;
+}
+
+.dashboard-card h6{
+    color:#6b7280;
+    margin-bottom:10px;
+    font-weight:500;
+}
+
+.dashboard-card h2{
+    color:#0f172a;
+    font-weight:700;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+.card-header{
+    background:#ffffff;
+    border-bottom:1px solid #ececec;
+    padding:18px 22px;
+}
+
+.card-header h4{
+    margin:0;
+    font-weight:600;
+}
+
+/* ==========================
+   Form
+========================== */
+
+.form-label{
+    font-weight:500;
+    margin-bottom:6px;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    padding:10px 14px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#198754;
+    box-shadow:0 0 0 .2rem rgba(25,135,84,.15);
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn{
+    border-radius:10px;
+    font-weight:500;
+    padding:10px 20px;
+}
+
+.btn-success{
+    background:#198754;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#157347;
+}
+
+.btn-warning{
+    color:#fff;
+}
+
+.btn-danger{
+    border:none;
+}
+
+/* ==========================
+   Search
+========================== */
+
+#search{
+    max-width:260px;
+    border-radius:10px;
+}
+
+/* ==========================
+   Table
+========================== */
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead th{
+    vertical-align:middle;
+    white-space:nowrap;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+.table tbody tr{
+    transition:.2s;
+}
+
+.table tbody tr:hover{
+    background:#f8f9fa;
+}
+
+/* ==========================
+   Action Buttons
+========================== */
+
+.table .btn{
+    min-width:75px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+    .navbar-brand{
+        font-size:1.1rem;
+    }
+
+    .card-header{
+        display:block!important;
+    }
+
+    #search{
+        width:100%!important;
+        max-width:none;
+        margin-top:15px;
+    }
+
+    .dashboard-card{
+        margin-bottom:15px;
+    }
+
+    .table{
+        font-size:14px;
+    }
+
+    .btn{
+        width:100%;
+        margin-bottom:5px;
+    }
+
+}
